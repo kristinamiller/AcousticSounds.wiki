@@ -23,13 +23,12 @@
 | id            | integer       | not null, primary key    |
 | title         | string        | not null, indexed        |
 | description   | text          |                          |
-| audio_url?    | string        | not null                 |
-| image_url?    | string        |                          |
-| artist_id     | integer       | not null, indexed        |
+| genre         | string        |                          |
+| artist_id     | integer       | not null, indexed, foreign key |
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
 
-* artist_id references users
+
 
 ## comments
 
@@ -42,16 +41,13 @@
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
 
-## playlists
+
+
+## artists
 
 | column name   | data type     |details                   |
 | ------------- |:-------------:| -----:                   |
 | id            | integer       | not null, primary key    |
-| title         | string        | not null, indexed        |
-| description   | text          |                          |
-| user_id       | integer       | not null                 |
-| song_id       | integer       | not null                 |
+| name          | string        | not null                 |
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
-
-* has_many song_ids?
