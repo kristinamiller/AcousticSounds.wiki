@@ -24,7 +24,7 @@
 | `id`            | integer       | not null, primary key    |
 | `title`         | string        | not null, indexed        |
 | `description`   | text          |                          |
-| `genre_id`         | integer        |                          |
+| `genre_id`         | integer        |   foreign key      |
 | `artist_id`     | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
@@ -50,6 +50,7 @@
 | ------------- |:-------------:| -----:                   |
 | `id`            | integer       | not null, primary key    |
 | `name`          | string        | not null                 |
+| `genre_id`         | integer        |   foreign key      |
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
 
@@ -63,3 +64,6 @@
 | `name`          | string        | not null                 |
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
+
+* `has_many` tracks
+* `has_many` artists
