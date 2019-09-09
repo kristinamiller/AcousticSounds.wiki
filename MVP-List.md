@@ -22,5 +22,5 @@ Description: AcousticCloud is an online music sharing and streaming platform for
 * Users can leave a comment on a song.
 * 2 days
 ### 7. User pages
-* Artists can have profiles
+* Users can have profiles
 * 2 days
