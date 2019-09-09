@@ -21,5 +21,5 @@
 * `DELETE` `/api/tracks/:id` - deletes track
 
 ### `comments`
-* `POST` `/api/comments` - creates comment
-* `DELETE` `/api/comments/:id` - deletes comment
+* `POST` `/api/tracks/:id/comments` - creates comment
+* `DELETE` `/api/tracks/:id/comments/:id` - deletes comment
