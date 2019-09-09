@@ -8,7 +8,7 @@ Description: AcousticCloud is an online music sharing and streaming platform for
 ### 2. Hosting on Heroku - 1 day
 
 ### 3. Production README - 1 day
-* 1 day
+
 ### 4. Track CRUD - 3 days
 * Upload Track - users can upload a track with audio files and an image
 * Delete Track - users can delete their own tracks
