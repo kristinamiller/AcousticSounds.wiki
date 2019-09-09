@@ -1,3 +1,7 @@
+# H1
+
+* `GET /` `StaticPagesController#root`
+
 # API Endpoints
 
 ### `users`
