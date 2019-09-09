@@ -24,7 +24,7 @@
 | `id`            | integer       | not null, primary key    |
 | `title`         | string        | not null, indexed        |
 | `description`   | text          |                          |
-| `genre`         | string        |                          |
+| `genre_id`         | integer        |                          |
 | `artist_id`     | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                 |
 | `updated_at`    | datetime      | not null                 |
@@ -54,3 +54,12 @@
 | `updated_at`    | datetime      | not null                 |
 
 * `has_many` tracks
+
+## `genres`
+
+| column name   | data type     |details                   |
+| ------------- |:-------------:| -----:                   |
+| `id`            | integer       | not null, primary key    |
+| `name`          | string        | not null                 |
+| `created_at`    | datetime      | not null                 |
+| `updated_at`    | datetime      | not null                 |
