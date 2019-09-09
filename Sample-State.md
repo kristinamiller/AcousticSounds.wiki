@@ -4,12 +4,12 @@
     users: {
       1: {
         id: 1,
-        username: "kristina",
+        display_name: "kristina",
         email: "kristina@acousticsounds.com"        
       },
       2: {
         id: 2,
-        username: "bobby",
+        display_name: "bobby",
         email: "bobby@gmail.com"
       }
     },
