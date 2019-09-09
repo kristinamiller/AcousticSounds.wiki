@@ -12,7 +12,7 @@
         email: "bobby@gmail.com"
       }
     },
-    songs: {
+    tracks: {
       1: {
         id: 1,
         title: "Pancho and Lefty",
@@ -38,15 +38,15 @@
     comments: {
       1: {
         id: 1,
-        body: "This song makes me cry"
+        body: "This track makes me cry"
         userId: 1,
-        songId: 1,
+        trackId: 1,
       },
       2: {
         id: 2,
         body: "so relatable!"
         userId: 2,
-        songId: 2,
+        trackId: 2,
       },
       
     artists: {
