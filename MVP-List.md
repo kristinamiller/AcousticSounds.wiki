@@ -9,9 +9,9 @@ Description: AcousticCloud is an online music sharing and streaming platform for
 
 ### 3. Production README - 1 day
 * 1 day
-### 4. Song CRUD - 3 days
-* Upload Song 
-* Delete Song
+### 4. Track CRUD - 3 days
+* Upload Track - users can upload a track with audio files and an image
+* Delete Track - users can delete their own tracks
 * Only available for logged in users.
   
 ### 5. Playing songs with progress bar with continuous play - 3 days
