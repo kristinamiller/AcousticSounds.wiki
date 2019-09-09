@@ -1,3 +1,4 @@
+
 # Database Schema
 
 ## users
@@ -17,7 +18,7 @@
 * index on session_token, unique: true
 * has_many comments
 
-## songs
+## tracks
 
 | column name   | data type     |details                   |
 | ------------- |:-------------:| -----:                   |
@@ -38,7 +39,7 @@
 | id            | integer       | not null, primary key    |
 | body          | text          | not null                 |
 | user_id       | integer       | not null, foreign key    |
-| song_id       | integer       | not null, foreign key    |
+| track_id       | integer       | not null, foreign key    |
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
 
@@ -53,4 +54,4 @@
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
 
-* has_many songs
+* has_many tracks
