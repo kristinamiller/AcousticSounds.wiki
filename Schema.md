@@ -15,6 +15,7 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* has_many comments
 
 ## songs
 
@@ -28,7 +29,7 @@
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
 
-
+* has_many comments
 
 ## comments
 
@@ -36,8 +37,8 @@
 | ------------- |:-------------:| -----:                   |
 | id            | integer       | not null, primary key    |
 | body          | text          | not null                 |
-| user_id       | integer       | not null                 |
-| song_id       | integer       | not null                 |
+| user_id       | integer       | not null, foreign key    |
+| song_id       | integer       | not null, foreign key    |
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
 
@@ -51,3 +52,5 @@
 | name          | string        | not null                 |
 | created_at    | datetime      | not null                 |
 | updated_at    | datetime      | not null                 |
+
+* has_many songs
