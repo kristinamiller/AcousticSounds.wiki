@@ -22,3 +22,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * DeleteCommentButton
 * `/tracks/new`
   * UploadSong
+* `/artists/:artistId`
+  * Artist show page
