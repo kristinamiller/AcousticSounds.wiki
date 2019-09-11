@@ -1,6 +1,6 @@
 Welcome to the AcousticSounds wiki!
 
-[Placeholder link to live page](https://github.com/kristinamiller/AcousticSounds)
+[Link to Live Page!](https://acousticsounds.herokuapp.com/)
 
 * [MVP List](https://github.com/kristinamiller/AcousticSounds/wiki/MVP-List)
 * [Backend Routes](https://github.com/kristinamiller/AcousticSounds/wiki/Backend-Routes)
