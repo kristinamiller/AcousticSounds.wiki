@@ -47,19 +47,6 @@
 | `updated_at`    | datetime      | not null                 |
 
 
-
-## `artists`
-
-| column name   | data type     |details                   |
-| ------------- |:-------------:| -----:                   |
-| `id`            | integer       | not null, primary key    |
-| `name`          | string        | not null                 |
-| `genre_id`         | integer        |   foreign key      |
-| `created_at`    | datetime      | not null                 |
-| `updated_at`    | datetime      | not null                 |
-
-* `has_many` tracks
-
 ## `genres`
 
 | column name   | data type     |details                   |
